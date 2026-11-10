@@ -1,0 +1,68 @@
+[
+  {
+    "objectID": 45434,
+    "accessionNumber": "JP1847",
+    "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+    "artistDisplayName": "Katsushika Hokusai",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q5586",
+    "objectDate": "ca. 1830–32",
+    "medium": "Woodblock print; ink and color on paper",
+    "culture": "Japan",
+    "department": "Asian Art",
+    "isPublicDomain": true,
+    "objectURL": "https://www.metmuseum.org/art/collection/search/45434",
+    "wikipedia_artist": {
+      "status": "verified_wikidata",
+      "lookup_title": "Katsushika Hokusai",
+      "page_id": 43357,
+      "title": "Hokusai",
+      "url": "https://en.wikipedia.org/wiki/Hokusai",
+      "redirected": true,
+      "wikidata_id": "Q5586"
+    }
+  },
+  {
+    "objectID": 36491,
+    "accessionNumber": "JP10",
+    "title": "Under the Wave off Kanagawa (Kanagawa oki nami ura), also known as The Great Wave, from the series Thirty-six Views of Mount Fuji (Fugaku sanjūrokkei)",
+    "artistDisplayName": "Katsushika Hokusai",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q5586",
+    "objectDate": "ca. 1830–32",
+    "medium": "Woodblock print; ink and color on paper",
+    "culture": "Japan",
+    "department": "Asian Art",
+    "isPublicDomain": true,
+    "objectURL": "https://www.metmuseum.org/art/collection/search/36491",
+    "wikipedia_artist": {
+      "status": "verified_wikidata",
+      "lookup_title": "Katsushika Hokusai",
+      "page_id": 43357,
+      "title": "Hokusai",
+      "url": "https://en.wikipedia.org/wiki/Hokusai",
+      "redirected": true,
+      "wikidata_id": "Q5586"
+    }
+  },
+  {
+    "objectID": 56926,
+    "accessionNumber": "JP2504",
+    "title": "Bow Moon",
+    "artistDisplayName": "Utagawa Hiroshige",
+    "artistWikidata_URL": "https://www.wikidata.org/wiki/Q200798",
+    "objectDate": "1832",
+    "medium": "Woodblock print; ink and color on paper",
+    "culture": "Japan",
+    "department": "Asian Art",
+    "isPublicDomain": true,
+    "objectURL": "https://www.metmuseum.org/art/collection/search/56926",
+    "wikipedia_artist": {
+      "status": "verified_wikidata",
+      "lookup_title": "Utagawa Hiroshige",
+      "page_id": 2492542,
+      "title": "Hiroshige",
+      "url": "https://en.wikipedia.org/wiki/Hiroshige",
+      "redirected": true,
+      "wikidata_id": "Q200798"
+    }
+  }
+]

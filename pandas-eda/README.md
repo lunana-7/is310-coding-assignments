@@ -6,7 +6,7 @@
 
 ## Open and run
 
-Use Python 3.10 or newer. From the repository root, create the course environment if you do not already have it, activate it, and install the requirements:
+Use Python 3.11 or newer (required by the pinned Pandas, Altair, and IPython kernel versions). From the repository root, create the course environment if you do not already have it, activate it, and install the requirements:
 
 ```sh
 python3 -m venv .venv
